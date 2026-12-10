@@ -69,11 +69,9 @@
       scrollTrigger: { trigger: k, start: "top 90%" } });
   });
 
-  // ---------- hero: video sinks and zooms, copy drifts away ----------
+  // ---------- hero: copy drifts away (the video is left untouched to keep it sharp) ----------
   const hero = $(".hero");
   if (hero && !reduce) {
-    gsap.to(".hero-video", { yPercent: 18, scale: 1.18, ease: "none",
-      scrollTrigger: { trigger: hero, start: "top top", end: "bottom top", scrub: true } });
     gsap.to(".hero-in", { y: -90, opacity: 0, ease: "none",
       scrollTrigger: { trigger: hero, start: "35% top", end: "bottom top", scrub: true } });
   }
@@ -127,7 +125,7 @@
   if (!reduce) gsap.fromTo(".final-bg img", { scale: 1.25 }, { scale: 1, ease: "none",
     scrollTrigger: { trigger: ".final", start: "top bottom", end: "center center", scrub: true } });
 
-  // ---------- desktop: magnetic buttons + warm light following the cursor ----------
+  // ---------- desktop: magnetic buttons ----------
   if (fine && !reduce) {
     $$(".magnetic, .btn-sm").forEach((b) => {
       const xTo = gsap.quickTo(b, "x", { duration: 0.6, ease: "elastic.out(1,0.4)" });
@@ -138,23 +136,6 @@
         yTo((e.clientY - r.top - r.height / 2) * 0.4);
       });
       b.addEventListener("pointerleave", () => { xTo(0); yTo(0); });
-    });
-    const glow = document.createElement("div");
-    glow.className = "cursor-glow";
-    document.body.appendChild(glow);
-    const gx = gsap.quickTo(glow, "x", { duration: 0.9, ease: "power3" });
-    const gy = gsap.quickTo(glow, "y", { duration: 0.9, ease: "power3" });
-    addEventListener("pointermove", (e) => { glow.style.opacity = 1; gx(e.clientX); gy(e.clientY); }, { passive: true });
-    document.addEventListener("pointerleave", () => (glow.style.opacity = 0));
-
-    // cards tilt toward the cursor
-    $$(".door, .vid").forEach((c) => {
-      c.addEventListener("pointermove", (e) => {
-        const r = c.getBoundingClientRect();
-        gsap.to(c, { rotateY: ((e.clientX - r.left) / r.width - 0.5) * 8, rotateX: -((e.clientY - r.top) / r.height - 0.5) * 8,
-          transformPerspective: 900, duration: 0.6, ease: "power3" });
-      });
-      c.addEventListener("pointerleave", () => gsap.to(c, { rotateX: 0, rotateY: 0, duration: 0.8, ease: "power3" }));
     });
   }
 

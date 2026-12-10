@@ -161,3 +161,23 @@ html,body{overflow-x:clip}
 .social a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.05);transition:background .3s,border-color .3s,transform .3s var(--ease)}
 .social svg{width:20px;height:20px;fill:#fff}
 .social a:hover{background:var(--coral);border-color:var(--coral);transform:translateY(-3px)}
+
+/* ===== round 3 ===== */
+/* magnetic buttons: GSAP moves them, so CSS must not animate transform at the same time (that caused the jitter) */
+html.has-motion .magnetic,html.has-motion .btn-sm{transition:background .25s,box-shadow .25s}
+html.has-motion .magnetic:hover,html.has-motion .btn-sm:hover{transform:none}
+/* compact contact form: fits a laptop screen */
+.final{padding:clamp(56px,7vw,90px) 0}
+.final h2{font-size:clamp(40px,5vw,76px)}
+.lead-form{gap:10px;padding:20px 24px}
+.f-row{gap:10px}
+.f{gap:4px}
+.f>span,.chips legend{font-size:12px}
+.f input,.f select{padding:10px 14px;border-radius:12px}
+.chips legend{margin-bottom:6px}
+.chips span{padding:7px 14px;font-size:14px}
+.consent{font-size:13px}
+.consent input{margin-top:1px}
+.lead-form .btn{padding:14px 20px;font-size:17px}
+.form-msg{min-height:0}
+.form-msg:empty{display:none}
