@@ -181,3 +181,8 @@ html.has-motion .magnetic:hover,html.has-motion .btn-sm:hover{transform:none}
 .lead-form .btn{padding:14px 20px;font-size:17px}
 .form-msg{min-height:0}
 .form-msg:empty{display:none}
+
+/* ===== round 4: hover without movement (lifting elements made them flicker at the edge) ===== */
+.btn:hover,.door:hover,.price:hover,.steps li:hover,.q button:hover,.q button:focus-visible,.social a:hover,.chips input:checked+span{transform:none!important}
+.door:hover{box-shadow:0 40px 80px -36px rgba(26,19,32,.75)}
+.price:hover{box-shadow:0 1px 0 rgba(26,19,32,.06),0 30px 60px -30px rgba(26,19,32,.7)}

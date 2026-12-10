@@ -7,7 +7,6 @@
   if (SplitText) gsap.registerPlugin(SplitText);
 
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const fine = matchMedia("(pointer: fine)").matches;
   const mobile = matchMedia("(max-width: 860px)").matches;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -124,20 +123,6 @@
   // ---------- final: background breathes in ----------
   if (!reduce) gsap.fromTo(".final-bg img", { scale: 1.25 }, { scale: 1, ease: "none",
     scrollTrigger: { trigger: ".final", start: "top bottom", end: "center center", scrub: true } });
-
-  // ---------- desktop: magnetic buttons ----------
-  if (fine && !reduce) {
-    $$(".magnetic, .btn-sm").forEach((b) => {
-      const xTo = gsap.quickTo(b, "x", { duration: 0.6, ease: "elastic.out(1,0.4)" });
-      const yTo = gsap.quickTo(b, "y", { duration: 0.6, ease: "elastic.out(1,0.4)" });
-      b.addEventListener("pointermove", (e) => {
-        const r = b.getBoundingClientRect();
-        xTo((e.clientX - r.left - r.width / 2) * 0.3);
-        yTo((e.clientY - r.top - r.height / 2) * 0.4);
-      });
-      b.addEventListener("pointerleave", () => { xTo(0); yTo(0); });
-    });
-  }
 
   addEventListener("load", () => ScrollTrigger.refresh());
 })();
