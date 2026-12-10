@@ -8,6 +8,16 @@
     X-Robots-Tag = "noindex, nofollow"
 
 [[headers]]
-  for = "/assets/*"
+  for = "/assets/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/assets/video/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"

@@ -134,7 +134,7 @@
       set("stile", ans.stile);
       set("formato", ans.formato);
       if (ans.formato !== "Online") form.interesse.value = "Lezione di prova · 30 €";
-      if (!form.messaggio.value) form.messaggio.value = `Quiz «Che ballo sei?»: ${ans.stile}, ${ans.livello.toLowerCase()}, ${ans.formato.toLowerCase()}.`;
+      form.quiz.value = `${ans.stile} · ${ans.livello} · ${ans.formato}`;
     });
   }
 

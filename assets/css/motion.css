@@ -128,3 +128,36 @@ html.has-motion .steps.scrub::before{--p:inherit;transition:none}
 .q[hidden],.q-result[hidden]{display:none}
 .gift-ribbon{right:10%}
 .gift-eur{right:calc(10% + 44px)}
+
+/* ===== round 2 ===== */
+html,body{overflow-x:clip}
+.scroll-hint{display:none}
+/* hero never slides under the header on short laptop screens */
+.hero{padding-top:110px}
+.hero-title{font-size:clamp(54px,min(9.5vw,15vh),132px)}
+@media (max-height:760px) and (min-width:861px){.hero-sub{margin-top:14px}.hero-cta{margin-top:20px}.hero-facts{margin-top:18px}}
+/* header: switch to the burger before the menu gets crowded */
+@media (min-width:861px) and (max-width:1180px){
+  .top .nav{gap:18px}.nav a{font-size:14px}
+}
+/* testimonials: text left, two vertical videos right */
+.voci{display:grid;grid-template-columns:1fr auto;gap:clamp(30px,5vw,80px);align-items:center}
+.voci .vids{margin-top:0;grid-template-columns:repeat(2,min(260px,calc(68vh * 9 / 16)));justify-content:end}
+.vid-play{justify-content:center}
+@media (max-width:860px){.voci{grid-template-columns:1fr}.voci .vids{margin-top:36px;grid-template-columns:1fr 1fr;justify-content:stretch}}
+/* "Cosa include" looks clickable */
+.include{padding:0;border:2px solid var(--coral);background:#fff;transition:box-shadow .3s,background .3s}
+.include:hover{box-shadow:0 14px 30px -18px rgba(255,90,60,.7)}
+.include summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;list-style:none;color:var(--coral);font-size:17px}
+.include summary::-webkit-details-marker{display:none}
+.include summary i{position:relative;flex:none;width:34px;height:34px;border-radius:50%;background:var(--coral);transition:transform .4s var(--ease)}
+.include summary i::before,.include summary i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:#fff;border-radius:2px}
+.include summary i::after{transform:rotate(90deg);transition:transform .4s var(--ease)}
+.include[open] summary i{transform:rotate(180deg)}
+.include[open] summary i::after{transform:rotate(0)}
+.include ul{margin:0;padding:0 22px 20px 42px}
+/* footer social icons */
+.social{gap:12px}
+.social a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.05);transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.social svg{width:20px;height:20px;fill:#fff}
+.social a:hover{background:var(--coral);border-color:var(--coral);transform:translateY(-3px)}
