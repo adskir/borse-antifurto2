@@ -15,15 +15,17 @@
 <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/motion.css">
 </head>
 <body>
 
 <header class="top" id="top">
   <a class="brand" href="#" aria-label="Mar La Criolla, torna su"><img src="/assets/img/logo.svg" alt="Mar La Criolla" width="118" height="64"></a>
-  <nav class="nav" aria-label="Sezioni">
-    <a href="#percorsi">Percorsi</a><a href="#metodo">Metodo</a><a href="#voci">Testimonianze</a><a href="#mar">Chi sono</a><a href="#prezzi">Prezzi</a>
+  <nav class="nav" id="menu" aria-label="Sezioni">
+    <a href="#percorsi">Percorsi</a><a href="#quiz">Quiz</a><a href="#regalo">Regalo</a><a href="#metodo">Metodo</a><a href="#voci">Testimonianze</a><a href="#mar">Chi sono</a><a href="#prezzi">Prezzi</a><a href="#contatto">Contatti</a>
   </nav>
-  <a class="btn btn-sm wa" data-wa="Ciao Mar! Vorrei prenotare la lezione di prova." href="#">Prenota</a>
+  <a class="btn btn-sm head-cta" href="#contatto">Prenota</a>
+  <button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </header>
 
 <main>
@@ -33,15 +35,14 @@
     data-m-mp4="/assets/video/mar-hero.mp4" data-m-webm="/assets/video/mar-hero.webm" data-m-poster="/assets/video/mar-hero-poster.jpg"></video>
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-in">
-    <p class="eyebrow reveal-up" style="--d:.1s"><span class="dot"></span>Bari · Salsa cubana · Bachata · Merengue</p>
+    <p class="eyebrow reveal-up" style="--d:.1s"><span class="dot"></span>Bari e online · Salsa cubana · Bachata · Merengue</p>
     <h1 class="hero-title">
       <span class="line"><span style="--d:.2s">Più sicurezza</span></span>
       <span class="line"><span style="--d:.32s"><em>in pista.</em></span></span>
     </h1>
-    <p class="hero-sub reveal-up" style="--d:.55s">Lezioni private a Bari, pensate per te. Il vostro primo ballo, creato insieme.</p>
+    <p class="hero-sub reveal-up" style="--d:.55s">Lezioni private di salsa, bachata e merengue, pensate per te: in presenza a Bari oppure online.</p>
     <div class="hero-cta reveal-up" style="--d:.7s">
-      <a class="btn wa" data-wa="Ciao Mar! Vorrei prenotare la lezione di prova." href="#">Prenota la lezione di prova · 30 €</a>
-      <a class="btn btn-ghost wa" data-wa="Ciao Mar! Ho un dubbio sulle lezioni, parliamone." href="#">Parliamone gratis</a>
+      <a class="btn btn-lg magnetic" href="#contatto" data-pick="Lezione di prova · 30 €">Prenota la lezione di prova · 30 €</a>
     </div>
     <ul class="hero-facts reveal-up" style="--d:.85s">
       <li>Bicampionessa internazionale di Timba</li><li>Oltre 550 allievi</li><li>+11 anni di esperienza</li>
@@ -52,8 +53,8 @@
 
 <div class="marquee" aria-hidden="true">
   <div class="mq-track">
-    <span>Salsa cubana</span><i>✦</i><span>Bachata</span><i>✦</i><span>Merengue</span><i>✦</i><span>Timba</span><i>✦</i><span>Primo ballo di nozze</span><i>✦</i><span>Lezioni private a Bari</span><i>✦</i>
-    <span>Salsa cubana</span><i>✦</i><span>Bachata</span><i>✦</i><span>Merengue</span><i>✦</i><span>Timba</span><i>✦</i><span>Primo ballo di nozze</span><i>✦</i><span>Lezioni private a Bari</span><i>✦</i>
+    <span>Salsa cubana</span><i>✦</i><span>Bachata</span><i>✦</i><span>Merengue</span><i>✦</i><span>Timba</span><i>✦</i><span>Lezioni online</span><i>✦</i><span>Buono regalo di Natale</span><i>✦</i>
+    <span>Salsa cubana</span><i>✦</i><span>Bachata</span><i>✦</i><span>Merengue</span><i>✦</i><span>Timba</span><i>✦</i><span>Lezioni online</span><i>✦</i><span>Buono regalo di Natale</span><i>✦</i>
   </div>
 </div>
 
@@ -65,21 +66,78 @@
       <article class="door reveal" style="--d:.05s">
         <div class="door-img"><img src="/assets/img/sala-800.webp" srcset="/assets/img/sala-800.webp 800w, /assets/img/sala-1400.webp 1400w" sizes="(max-width:860px) 100vw, 50vw" alt="Mar La Criolla durante una lezione in sala" loading="lazy"></div>
         <div class="door-body">
-          <span class="tag">Lezioni private</span>
+          <span class="tag">In presenza a Bari</span>
           <h3>Il tuo percorso di danza</h3>
           <p>Salsa, bachata e merengue con un piano personalizzato e un ritmo costruito intorno a te.</p>
-          <a class="link-arrow wa" data-wa="Ciao Mar! Vorrei informazioni sulle lezioni private." href="#">Scopri il tuo percorso <span aria-hidden="true">→</span></a>
+          <a class="link-arrow" href="#contatto" data-format="In presenza a Bari">Scopri il tuo percorso <span aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="door reveal" style="--d:.15s">
-        <div class="door-img"><img src="/assets/img/sposi-800.webp" alt="Sposi che ballano il primo ballo" loading="lazy"></div>
+        <div class="door-img"><img src="/assets/img/ballerina-800.webp" alt="Mar La Criolla mentre balla" loading="lazy" style="object-position:50% 30%"></div>
         <div class="door-body">
-          <span class="tag tag-gold">Matrimonio</span>
-          <h3>Primo ballo di nozze</h3>
-          <p>Una coreografia pensata per voi: un primo ballo che racconta la vostra storia.</p>
-          <a class="link-arrow wa" data-wa="Ciao Mar! Vorrei informazioni sul primo ballo di nozze." href="#">Scopri il percorso <span aria-hidden="true">→</span></a>
+          <span class="tag tag-gold">Online</span>
+          <h3>Lezioni private online</h3>
+          <p>Salsa, bachata e merengue con lo stesso piano personalizzato, da casa tua.</p>
+          <a class="link-arrow" href="#contatto" data-format="Online">Scopri il tuo percorso <span aria-hidden="true">→</span></a>
         </div>
       </article>
+    </div>
+  </div>
+</section>
+
+<section class="gift" id="regalo" aria-label="Buono regalo di Natale">
+  <div class="wrap gift-in">
+    <div class="gift-card reveal" aria-hidden="true">
+      <span class="gift-ribbon"></span>
+      <img src="/assets/img/logo.svg" alt="" width="110" height="60">
+      <b>Buono regalo</b>
+      <small>Lezione di prova · 60 min</small>
+      <span class="gift-eur">30 €</span>
+    </div>
+    <div class="gift-text">
+      <p class="kicker reveal">Natale 2026</p>
+      <h2 class="h2">Regala un ballo</h2>
+      <p class="lead reveal">Un buono regalo per una lezione di prova privata con Mar: salsa, bachata o merengue, a Bari o online. Un regalo diverso, da vivere insieme.</p>
+      <a class="btn btn-lg magnetic reveal" href="#contatto" data-pick="Buono regalo di Natale · 30 €">Regala la lezione di prova · 30 €</a>
+    </div>
+  </div>
+  <div class="gift-sparkles" aria-hidden="true"></div>
+</section>
+
+<section class="sec sec-dark quiz-sec" id="quiz">
+  <div class="wrap">
+    <p class="kicker reveal">Quiz · 3 domande</p>
+    <h2 class="h2">Che ballo sei?</h2>
+    <p class="lead reveal">Rispondi a tre domande e scopri da quale ballo e in quale formato iniziare.</p>
+    <div class="quiz reveal" data-step="0">
+      <div class="quiz-bar"><span></span></div>
+      <fieldset class="q" data-q="stile">
+        <legend><i>1/3</i>Cosa cerchi nel ballo?</legend>
+        <button type="button" data-v="Salsa cubana"><b>Energia e ritmo</b><span>Musica che ti accende e ti fa muovere</span></button>
+        <button type="button" data-v="Bachata"><b>Connessione</b><span>Musica romantica e ballo vicino al partner</span></button>
+        <button type="button" data-v="Merengue"><b>Allegria e leggerezza</b><span>Passi semplici per divertirti subito</span></button>
+      </fieldset>
+      <fieldset class="q" data-q="livello" hidden>
+        <legend><i>2/3</i>Da dove parti?</legend>
+        <button type="button" data-v="Parto da zero"><b>Da zero</b><span>Non ho mai ballato</span></button>
+        <button type="button" data-v="Ho fatto qualche lezione"><b>Qualche lezione</b><span>Conosco i passi base</span></button>
+        <button type="button" data-v="Ballo già"><b>Ballo già</b><span>Voglio migliorare tecnica e stile</span></button>
+      </fieldset>
+      <fieldset class="q" data-q="formato" hidden>
+        <legend><i>3/3</i>Dove preferisci ballare?</legend>
+        <button type="button" data-v="In presenza a Bari"><b>In sala a Bari</b><span>Lezione privata in presenza</span></button>
+        <button type="button" data-v="Online"><b>Online</b><span>Da casa tua, ovunque tu sia</span></button>
+      </fieldset>
+      <div class="q-result" hidden>
+        <p class="kicker">Il tuo ballo</p>
+        <h3 class="q-style"></h3>
+        <p class="q-meta"></p>
+        <p>Ti consiglio di iniziare con una lezione di prova: ci conosciamo, valutiamo il tuo livello e costruiamo insieme il tuo piano.</p>
+        <div class="q-actions">
+          <a class="btn btn-lg magnetic q-go" href="#contatto">Prenota la lezione di prova</a>
+          <button type="button" class="q-again">Rifai il quiz</button>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -99,7 +157,7 @@
     <h2 class="h2 reveal">Il percorso completo in 5 passi</h2>
     <p class="lead reveal">Un percorso chiaro e in ordine. Dal primo passo alla sfida finale, senza salti né improvvisazioni.</p>
     <ol class="steps">
-      <li class="reveal" style="--d:.0s"><i>01</i><b>Scegli lo stile</b><span>Salsa o bachata, a Bari.</span></li>
+      <li class="reveal" style="--d:.0s"><i>01</i><b>Scegli lo stile</b><span>Salsa, bachata o merengue, a Bari o online.</span></li>
       <li class="reveal" style="--d:.08s"><i>02</i><b>Definiamo gli obiettivi</b><span>Disegniamo il tuo piano personalizzato.</span></li>
       <li class="reveal" style="--d:.16s"><i>03</i><b>Scegli l'orario</b><span>Troviamo il momento migliore per te.</span></li>
       <li class="reveal" style="--d:.24s"><i>04</i><b>Inizi le lezioni</b><span>Impari con accompagnamento e feedback.</span></li>
@@ -135,7 +193,7 @@
       <p class="kicker reveal">Chi sono</p>
       <h2 class="h2 reveal"><em>La danza è un viaggio:</em> nelle proprie radici, nella propria espressione, verso nuove piste.</h2>
       <p class="reveal">Sono Marjorie Ricse, conosciuta come Mar La Criolla: ballerina, insegnante e coreografa, bicampionessa internazionale di Timba. Le mie radici peruviane e la cultura cubana hanno dato forma alla mia identità. Da qui nasce anche Timba Criolla, il progetto con cui promuovo il folklore peruviano attraverso il dialogo con la musica cubana.</p>
-      <p class="reveal">Con oltre 11 anni di esperienza nel mondo della danza e più di 550 allievi accompagnati, creo esperienze personali e curate: percorsi per imparare al tuo ritmo, primi balli che raccontano la vostra storia e congressi scelti con passione.</p>
+      <p class="reveal">Con oltre 11 anni di esperienza nel mondo della danza e più di 550 allievi accompagnati, creo esperienze personali e curate: percorsi per imparare al tuo ritmo.</p>
       <ul class="awards">
         <li class="reveal"><i>1°</i><div><b>Bicampionessa internazionale di Timba</b><span>1° posto come solista, Timba 1vs1 al Timbeando Festival 2020 e 2024</span></div></li>
         <li class="reveal"><i>1°</i><div><b>Riconoscimento internazionale</b><span>1° posto alla competizione internazionale online Ven Baila Cuba 2020</span></div></li>
@@ -163,15 +221,15 @@
     <h2 class="h2 reveal">Prezzi chiari, senza sorprese</h2>
     <p class="lead reveal">Lezioni private di salsa cubana, bachata e merengue, in presenza a Bari e con un piano personalizzato.</p>
     <div class="prices">
-      <a class="price price-top reveal wa" data-wa="Ciao Mar! Vorrei prenotare la prima lezione di prova (60 min, 30 €)." href="#">
+      <a class="price price-top reveal " href="#contatto" data-pick="Lezione di prova · 30 €" data-format="In presenza a Bari">
         <span class="p-tag">Per iniziare</span>
         <b>Prima lezione di prova</b><small>60 min · in presenza a Bari</small>
         <span class="p-eur">30 €</span><span class="p-go">Prenota →</span>
       </a>
-      <a class="price reveal wa" style="--d:.05s" data-wa="Ciao Mar! Vorrei informazioni sul pacchetto 4 lezioni." href="#"><b>Pacchetto 4 lezioni</b><small>60 min · valido 3 mesi</small><span class="p-eur">200 €</span></a>
-      <a class="price reveal wa" style="--d:.1s" data-wa="Ciao Mar! Vorrei informazioni sul pacchetto 8 lezioni." href="#"><b>Pacchetto 8 lezioni</b><small>60 min · valido 6 mesi</small><span class="p-eur">380 €</span></a>
-      <a class="price reveal wa" style="--d:.15s" data-wa="Ciao Mar! Vorrei informazioni sulla lezione privata di 90 minuti." href="#"><b>Lezione privata</b><small>90 min · per una coreografia o una gara</small><span class="p-eur">75 €</span></a>
-      <a class="price reveal wa" style="--d:.2s" data-wa="Ciao Mar! Vorrei informazioni sulla lezione di coppia." href="#"><b>Lezione di coppia</b><small>60 min · due persone, un solo obiettivo</small><span class="p-eur">70 €</span></a>
+      <a class="price reveal " style="--d:.05s" href="#contatto" data-pick="Pacchetto 4 lezioni"><b>Pacchetto 4 lezioni</b><small>60 min · valido 3 mesi</small><span class="p-eur">200 €</span></a>
+      <a class="price reveal " style="--d:.1s" href="#contatto" data-pick="Pacchetto 8 lezioni"><b>Pacchetto 8 lezioni</b><small>60 min · valido 6 mesi</small><span class="p-eur">380 €</span></a>
+      <a class="price reveal " style="--d:.15s" href="#contatto" data-pick="Lezione privata 90 min"><b>Lezione privata</b><small>90 min · per una coreografia o una gara</small><span class="p-eur">75 €</span></a>
+      <a class="price reveal " style="--d:.2s" href="#contatto" data-pick="Lezione di coppia"><b>Lezione di coppia</b><small>60 min · due persone, un solo obiettivo</small><span class="p-eur">70 €</span></a>
     </div>
     <details class="include reveal">
       <summary>Cosa include ogni lezione</summary>
@@ -180,6 +238,7 @@
         <li>Correzione tecnica e di musicalità in tempo reale</li>
         <li>Supporto su WhatsApp tra una lezione e l'altra</li>
         <li>Revisione dei video della tua pratica</li>
+        <li>Su richiesta, registriamo un video del tuo ballo durante la lezione</li>
         <li>Sala a Bari coordinata da me</li>
         <li>Su richiesta: Lady Style, preparazione alle gare, analisi dei tuoi video</li>
       </ul>
@@ -188,15 +247,47 @@
   </div>
 </section>
 
-<section class="final">
+<section class="final" id="contatto">
   <div class="final-bg" aria-hidden="true"><img src="/assets/img/ritratto-800.webp" alt="" loading="lazy"></div>
   <div class="wrap final-in">
-    <h2 class="reveal">Inizia oggi la tua <em>evoluzione</em> nel ballo.</h2>
-    <p class="reveal">Raccontami i tuoi obiettivi e ti aiuto a trovare l'opzione migliore per te. Su WhatsApp, in 5 minuti: gratis e senza impegno.</p>
-    <div class="hero-cta reveal">
-      <a class="btn wa" data-wa="Ciao Mar! Vorrei prenotare la lezione di prova." href="#">Prenota la lezione di prova</a>
-      <a class="btn btn-ghost wa" data-wa="Ciao Mar! Ho un dubbio sulle lezioni, parliamone." href="#">Parliamone gratis</a>
+    <div class="final-copy">
+      <h2 class="reveal">Inizia oggi la tua <em>evoluzione</em> nel ballo.</h2>
+      <p class="reveal">Raccontami i tuoi obiettivi e ti aiuto a trovare l'opzione migliore per te. Gratis e senza impegno.</p>
     </div>
+    <form class="lead-form reveal" name="contatto" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contatto">
+      <p hidden><label>Non compilare: <input name="bot-field"></label></p>
+      <div class="f-row">
+        <label class="f"><span>Nome</span><input name="nome" required autocomplete="given-name"></label>
+        <label class="f"><span>Telefono / WhatsApp</span><input name="telefono" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+39"></label>
+      </div>
+      <fieldset class="chips"><legend>Stile</legend>
+        <label><input type="radio" name="stile" value="Salsa cubana" required><span>Salsa cubana</span></label>
+        <label><input type="radio" name="stile" value="Bachata"><span>Bachata</span></label>
+        <label><input type="radio" name="stile" value="Merengue"><span>Merengue</span></label>
+        <label><input type="radio" name="stile" value="Non so ancora"><span>Non so ancora</span></label>
+      </fieldset>
+      <fieldset class="chips"><legend>Formato</legend>
+        <label><input type="radio" name="formato" value="In presenza a Bari" required><span>In presenza a Bari</span></label>
+        <label><input type="radio" name="formato" value="Online"><span>Online</span></label>
+      </fieldset>
+      <label class="f"><span>Cosa ti interessa</span>
+        <select name="interesse">
+          <option>Lezione di prova · 30 €</option>
+          <option>Buono regalo di Natale · 30 €</option>
+          <option>Pacchetto 4 lezioni</option>
+          <option>Pacchetto 8 lezioni</option>
+          <option>Lezione privata 90 min</option>
+          <option>Lezione di coppia</option>
+          <option>Non lo so ancora</option>
+        </select>
+      </label>
+      <label class="f"><span>Messaggio <small>(facoltativo)</small></span><textarea name="messaggio" rows="3"></textarea></label>
+      <input type="hidden" name="utm_source"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content">
+      <label class="consent"><input type="checkbox" name="consenso" value="si" required><span>Acconsento a essere ricontattato/a da Mar La Criolla per rispondere alla mia richiesta.</span></label>
+      <button class="btn btn-lg magnetic" type="submit">Invia la richiesta</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
   </div>
 </section>
 </main>
@@ -211,13 +302,18 @@
       <li><a href="https://www.youtube.com/@timbacriolla_it" target="_blank" rel="noopener">YouTube</a></li>
       <li><a href="https://marlacriolla.com" target="_blank" rel="noopener">marlacriolla.com</a></li>
     </ul>
-    <p class="small">Foto: Pablo Rios Photo, Story Films (@storyfilmsmc) e archivio di Mar. Nessun cookie: i video YouTube si caricano solo se premi play.</p>
+    <p class="small">Foto: Pablo Rios Photo, Story Films (@storyfilmsmc) e archivio di Mar. Nessun cookie: i video YouTube si caricano solo se premi play. I dati del modulo servono solo a rispondere alla tua richiesta.</p>
     <p class="small">© 2026 Mar La Criolla · Sito realizzato da <a href="https://clickbari.it" target="_blank" rel="noopener">ClickBari</a></p>
   </div>
 </footer>
 
-<a class="sticky-cta wa" data-wa="Ciao Mar! Vorrei prenotare la lezione di prova." href="#">Prenota la prova · 30 €</a>
+<a class="sticky-cta wa" data-wa="Ciao Mar! Vorrei prenotare la lezione di prova." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg><span>Prenota la prova · 30 €</span></a>
 
+<script src="/assets/js/vendor/gsap.min.js" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/js/vendor/SplitText.min.js" defer></script>
+<script src="/assets/js/vendor/lenis.min.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/motion.js" defer></script>
 </body>
 </html>
