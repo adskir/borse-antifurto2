@@ -1,9 +1,16 @@
-# Mar La Criolla — landing per le campagne (bozza)
+# MAR LA CRIOLLA — prototipo privato del nuovo sito
 
-Landing statica (HTML/CSS/JS, nessuna build) per le lezioni private di salsa e bachata di Mar La Criolla a Bari.
-Il sito principale resta https://marlacriolla.com (repo `adskir/bozza-mar`); questa pagina serve per le campagne (es. Instagram).
+Sito statico (HTML/CSS/JS, nessuna build) costruito sul prompt di Mar ("Crear la web de MAR LA CRIOLLA — prototipo privado").
+Prende il posto della landing per le campagne; la landing è salvata nel ramo `backup-bozza-2026-12-11`.
 
-- Tutti i pulsanti aprono WhatsApp di Mar (+39 344 408 4291) con un messaggio già scritto.
-- Testi, foto, video e prezzi presi dal sito di Mar (7.12.2026). Se cambiano lì, aggiornarli anche qui.
-- `noindex` (meta + header in `netlify.toml`) per non fare concorrenza a marlacriolla.com su Google.
-- Il vecchio sito delle borse antifurto è nella cronologia git (commit 3a5c71f).
+- Pagine: `/` (apertura 8 s + sequenza Private / Wedding / World), `/criolla-private/`, `/criolla-wedding/`, `/criolla-world/`, `/chi-sono/`.
+- Palette e tipografia dal PDF "DISEÑO Y ESTRUCTURA" (Cormorant Garamond 500, Montserrat; font locali in `assets/fonts`).
+- WhatsApp di Mar (+39 344 408 4291) in `assets/js/site.js`; ogni link ha il suo messaggio iniziale (`data-wa`).
+- `noindex` (meta + header in `netlify.toml`): prototipo privato, da non collegare a marlacriolla.com.
+
+## Materiali provvisori da sostituire
+- Video home: per ora `assets/video/mar-hero-h.mp4` / `mar-hero.mp4` (lezione Criolla Private). Sostituire con
+  VIDEO PAGINA PRINCIPAL_Marlacriolla (orizzontale) e VIDEO VERTICAL_MARLACRIOLLA (verticale): attributi `data-video-*` di ogni `.scene` in `index.html`.
+  Le scene Wedding e World usano lo stesso video, con la scritta "Video provvisorio".
+- Foto Wedding (`assets/img/sposi-800.webp`): verificare provenienza e permesso, o sostituire con una coppia reale di Mar.
+- Testimonianze video: confermare il permesso delle persone prima di qualsiasi pubblicazione.
